@@ -1,4 +1,4 @@
-> Generated from [`doc/architecture.md`](https://github.com/klopsquark/Flee/blob/develop/doc/architecture.md) at commit `1978a74`. Edit the source in the repository.
+> Generated from [`doc/architecture.md`](https://github.com/klopsquark/Flee/blob/develop/doc/architecture.md) at commit `d4989d9`. Edit the source in the repository.
 
 How Flee turns expression text into a delegate, for whoever works on the library or wants to know
 what happens behind the API. Figures and the history of the code base are in

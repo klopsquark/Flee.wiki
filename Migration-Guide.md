@@ -1,4 +1,4 @@
-> Generated from [`doc/migration-from-flee-2.0.md`](https://github.com/klopsquark/Flee/blob/develop/doc/migration-from-flee-2.0.md) at commit `1978a74`. Edit the source in the repository.
+> Generated from [`doc/migration-from-flee-2.0.md`](https://github.com/klopsquark/Flee/blob/develop/doc/migration-from-flee-2.0.md) at commit `d4989d9`. Edit the source in the repository.
 
 The fork is source-compatible with Flee 2.0.0 (upstream `mparlak/Flee`): code that compiled
 against 2.0.0 compiles against the fork. This page lists what you may notice anyway. Every item
@@ -58,8 +58,9 @@ All of these fix bugs; most turn an exception or a crash into a working result.
 - On .NET 10 the first evaluation of an expression that reads variables is about 20 times faster
   than with an unmodified Flee 2.0.0 on .NET 10, and loading a calculation engine about 30 times
   (R-019). Steady-state evaluation is unchanged or faster.
-- Compared with Flee 2.0.0 on .NET 6, the fork on .NET 10 parses, compiles and evaluates about 45 %
-  faster (`benchmarks/results/phase3-runtimes`).
+- Compared with Flee 2.0.0 on .NET 6, release 2.6.0 on .NET 10 parses and compiles in about half
+  the time and evaluates in about 40 % of it (geometric means over 15 vectors,
+  `benchmarks/results/release-2.6.0`). On .NET 6 itself it is about 30 % faster.
 
 ## Unchanged on purpose
 

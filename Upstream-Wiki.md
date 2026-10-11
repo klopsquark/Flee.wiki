@@ -1,4 +1,4 @@
-> Generated from [`doc/upstream-wiki.md`](https://github.com/klopsquark/Flee/blob/develop/doc/upstream-wiki.md) at commit `1978a74`. Edit the source in the repository.
+> Generated from [`doc/upstream-wiki.md`](https://github.com/klopsquark/Flee/blob/develop/doc/upstream-wiki.md) at commit `d4989d9`. Edit the source in the repository.
 
 The upstream wiki ([github.com/mparlak/Flee/wiki](https://github.com/mparlak/Flee/wiki), 12 pages,
 read 2026-10-10) is the only user documentation upstream offers besides its README. Every code

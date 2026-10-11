@@ -1,4 +1,4 @@
-> Generated from [`doc/language-reference.md`](https://github.com/klopsquark/Flee/blob/develop/doc/language-reference.md) at commit `1978a74`. Edit the source in the repository.
+> Generated from [`doc/language-reference.md`](https://github.com/klopsquark/Flee/blob/develop/doc/language-reference.md) at commit `d4989d9`. Edit the source in the repository.
 
 This page describes the expressions Flee compiles: literals, operators, conversions and how
 members of .NET types are reached. The API that sets up contexts, variables and imports is in

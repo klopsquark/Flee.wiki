@@ -1,4 +1,4 @@
-> Generated from [`doc/api-guide.md`](https://github.com/klopsquark/Flee/blob/develop/doc/api-guide.md) at commit `1978a74`. Edit the source in the repository.
+> Generated from [`doc/api-guide.md`](https://github.com/klopsquark/Flee/blob/develop/doc/api-guide.md) at commit `d4989d9`. Edit the source in the repository.
 
 How to use Flee from C#: contexts, imports, variables, owners, on-demand values, options, errors
 and the calculation engine. The expression language itself is described in

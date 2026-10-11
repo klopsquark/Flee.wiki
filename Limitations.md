@@ -1,4 +1,4 @@
-> Generated from [`doc/limitations.md`](https://github.com/klopsquark/Flee/blob/develop/doc/limitations.md) at commit `1978a74`. Edit the source in the repository.
+> Generated from [`doc/limitations.md`](https://github.com/klopsquark/Flee/blob/develop/doc/limitations.md) at commit `d4989d9`. Edit the source in the repository.
 
 What Flee does not do, or does differently from C#. Items that may change later are listed in
 [deferred.md](Deferred-Work) with their id.
